@@ -17,5 +17,6 @@
   "engineering_implication": "Demonstrates record structure only.",
   "proposed_response": "None.",
   "copyright_notes": "Synthetic fixture; replace with properly sourced records only.",
-  "revision_history": []
+  "revision_history": [],
+  "schema_version": "0.1.0"
 }
