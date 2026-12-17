@@ -1,5 +1,19 @@
-# Evidence and Protocol Registry Rules
+# Public Workflow Research Architecture
 
-Every research entry includes public source URL, title, date, timecode, transcript origin, observation, evidence label, confidence, interpretation, proposed engineering response, failure cases, safety implications, and revision history.
+## Purpose
+Maintain a provenance-aware research record of public material describing xQc's AI-assisted coding workflow. The repository is not affiliated with or endorsed by xQc.
 
-OBSERVED means directly visible/audible. REPORTED means secondary-source claim. INFERRED means engineering interpretation. PROPOSED means this project's design. Do not promote a proposed protocol label to an attributed xQc practice without source evidence. Prefer original public recordings; do not reproduce full copyrighted transcripts.
+## Evidence pipeline
+Source discovery -> source identity and publication metadata -> segment/timecode selection -> original-source review -> evidence label -> observation record -> alternative interpretations -> engineering inference -> separately labeled proposal -> review and revision.
+
+## Evidence classes
+OBSERVED requires direct review of an original public source. REPORTED is a secondary-source claim. INFERRED is an engineering interpretation. PROPOSED is a locally authored design. Do not merge these categories.
+
+## Protocol candidate record
+Candidate ID, label, source URL, title, date, timecode, transcript origin, observation, evidence class, confidence, alternative interpretation, proposed implementation, failure cases, safety implications, revision history.
+
+## Research ethics
+Do not claim xQc coined or invented multi-agent coding. Do not attribute local protocol names to him without source evidence. Do not republish full copyrighted streams or transcripts. Do not collect private personal information.
+
+## Status
+Research registry architecture only. It does not claim exhaustive source coverage or direct review of every referenced recording.
