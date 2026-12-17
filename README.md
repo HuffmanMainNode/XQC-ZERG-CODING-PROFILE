@@ -46,3 +46,9 @@ Do not republish full streams, long transcript passages, or protected media. Use
 ## Current status
 
 Research registry and protocol-candidate documentation. This repository is not an official xQc project and does not establish a complete or independently audited account of any private workflow.
+## Machine-readable research assets
+
+- [Research evidence schema](schemas/research-evidence.schema.json).
+- [Synthetic research record](examples/research-evidence.example.json).
+- [Protocol candidate registry](registry/protocol-candidates.md).
+- [Architecture](docs/ARCHITECTURE.md), [repository descriptor](zerg-repository.json), [agent contract](AGENTS.md), and [LLM index](llms.txt).
