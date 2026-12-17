@@ -97,5 +97,6 @@
     "evidence_class",
     "observation",
     "confidence"
-  ]
+  ],
+  "$id": "https://raw.githubusercontent.com/HuffmanMainNode/XQC-ZERG-CODING-PROFILE/main/schemas/research-evidence.schema.json"
 }
